@@ -1,0 +1,287 @@
+{
+  "event": {
+    "name": "Track 7 Grand Prix",
+    "year": 2026
+  },
+  "mode": "before_qualifying",
+  "isDemo": true,
+  "predictions": [
+    {
+      "driver_name": "15. Pryce",
+      "team": "Helix Motorsport",
+      "grid": null,
+      "p_win": 0.2459701580219752,
+      "p_podium": 0.5395938355390505,
+      "team_color": "#868E96"
+    },
+    {
+      "driver_name": "03. Dorsey",
+      "team": "Helix Motorsport",
+      "grid": null,
+      "p_win": 0.22371542117722268,
+      "p_podium": 0.3250952886380273,
+      "team_color": "#868E96"
+    },
+    {
+      "driver_name": "25. Zeller",
+      "team": "Jade Team",
+      "grid": null,
+      "p_win": 0.17280034604295122,
+      "p_podium": 0.5451433974611019,
+      "team_color": "#2F9E44"
+    },
+    {
+      "driver_name": "04. Ekdahl",
+      "team": "Jade Team",
+      "grid": null,
+      "p_win": 0.10960854829676069,
+      "p_podium": 0.5648358189658419,
+      "team_color": "#2F9E44"
+    },
+    {
+      "driver_name": "02. Castell",
+      "team": "Boreal GP",
+      "grid": null,
+      "p_win": 0.040853446796663154,
+      "p_podium": 0.21608751753142705,
+      "team_color": "#D6336C"
+    },
+    {
+      "driver_name": "08. Ibarra",
+      "team": "Apex Racing",
+      "grid": null,
+      "p_win": 0.04082064657548746,
+      "p_podium": 0.07790324196883944,
+      "team_color": "#1F6FEB"
+    },
+    {
+      "driver_name": "01. Bishop",
+      "team": "Apex Racing",
+      "grid": null,
+      "p_win": 0.03198057270746969,
+      "p_podium": 0.14330087596809257,
+      "team_color": "#1F6FEB"
+    },
+    {
+      "driver_name": "24. Yates",
+      "team": "Cobalt Motorsport",
+      "grid": null,
+      "p_win": 0.027113547811287577,
+      "p_podium": 0.10995732698720895,
+      "team_color": "#2B8A3E"
+    },
+    {
+      "driver_name": "22. Weir",
+      "team": "Boreal GP",
+      "grid": null,
+      "p_win": 0.025071314558639504,
+      "p_podium": 0.13885219629855283,
+      "team_color": "#D6336C"
+    },
+    {
+      "driver_name": "12. Mora",
+      "team": "Ion Racing",
+      "grid": null,
+      "p_win": 0.020189402893155208,
+      "p_podium": 0.07494287029915576,
+      "team_color": "#A61E4D"
+    },
+    {
+      "driver_name": "18. Sato",
+      "team": "Ion Racing",
+      "grid": null,
+      "p_win": 0.019640148593660815,
+      "p_podium": 0.03500339695617712,
+      "team_color": "#A61E4D"
+    },
+    {
+      "driver_name": "14. Oduya",
+      "team": "Granite GP",
+      "grid": null,
+      "p_win": 0.012112310902415614,
+      "p_podium": 0.08351238577836584,
+      "team_color": "#5F3DC4"
+    },
+    {
+      "driver_name": "09. Jansen",
+      "team": "Cobalt Motorsport",
+      "grid": null,
+      "p_win": 0.0104807225995509,
+      "p_podium": 0.046322933675125216,
+      "team_color": "#2B8A3E"
+    },
+    {
+      "driver_name": "13. Nagel",
+      "team": "Granite GP",
+      "grid": null,
+      "p_win": 0.004805940018974874,
+      "p_podium": 0.039707312774400934,
+      "team_color": "#5F3DC4"
+    },
+    {
+      "driver_name": "06. Gray",
+      "team": "Delta Works",
+      "grid": null,
+      "p_win": 0.0037269364525499334,
+      "p_podium": 0.013846388400904417,
+      "team_color": "#F08C00"
+    }
+  ],
+  "driverStandings": [
+    {
+      "driver_name": "15. Pryce",
+      "team": "Helix Motorsport",
+      "pts": 318,
+      "wins": 6,
+      "team_color": "#868E96"
+    },
+    {
+      "driver_name": "04. Ekdahl",
+      "team": "Jade Team",
+      "pts": 279,
+      "wins": 5,
+      "team_color": "#2F9E44"
+    },
+    {
+      "driver_name": "25. Zeller",
+      "team": "Jade Team",
+      "pts": 203,
+      "wins": 2,
+      "team_color": "#2F9E44"
+    },
+    {
+      "driver_name": "03. Dorsey",
+      "team": "Helix Motorsport",
+      "pts": 178,
+      "wins": 2,
+      "team_color": "#868E96"
+    },
+    {
+      "driver_name": "02. Castell",
+      "team": "Boreal GP",
+      "pts": 143,
+      "wins": 0,
+      "team_color": "#D6336C"
+    },
+    {
+      "driver_name": "24. Yates",
+      "team": "Cobalt Motorsport",
+      "pts": 124,
+      "wins": 0,
+      "team_color": "#2B8A3E"
+    },
+    {
+      "driver_name": "22. Weir",
+      "team": "Boreal GP",
+      "pts": 116,
+      "wins": 0,
+      "team_color": "#D6336C"
+    },
+    {
+      "driver_name": "12. Mora",
+      "team": "Ion Racing",
+      "pts": 105,
+      "wins": 1,
+      "team_color": "#A61E4D"
+    },
+    {
+      "driver_name": "08. Ibarra",
+      "team": "Apex Racing",
+      "pts": 86,
+      "wins": 1,
+      "team_color": "#1F6FEB"
+    },
+    {
+      "driver_name": "01. Bishop",
+      "team": "Apex Racing",
+      "pts": 78,
+      "wins": 1,
+      "team_color": "#1F6FEB"
+    },
+    {
+      "driver_name": "09. Jansen",
+      "team": "Cobalt Motorsport",
+      "pts": 77,
+      "wins": 0,
+      "team_color": "#2B8A3E"
+    },
+    {
+      "driver_name": "14. Oduya",
+      "team": "Granite GP",
+      "pts": 66,
+      "wins": 0,
+      "team_color": "#5F3DC4"
+    }
+  ],
+  "teamStandings": [
+    {
+      "name": "Helix Motorsport",
+      "pts": 496,
+      "wins": 8,
+      "color": "#868E96"
+    },
+    {
+      "name": "Jade Team",
+      "pts": 482,
+      "wins": 7,
+      "color": "#2F9E44"
+    },
+    {
+      "name": "Boreal GP",
+      "pts": 259,
+      "wins": 0,
+      "color": "#D6336C"
+    },
+    {
+      "name": "Cobalt Motorsport",
+      "pts": 201,
+      "wins": 0,
+      "color": "#2B8A3E"
+    },
+    {
+      "name": "Apex Racing",
+      "pts": 164,
+      "wins": 2,
+      "color": "#1F6FEB"
+    },
+    {
+      "name": "Ion Racing",
+      "pts": 162,
+      "wins": 1,
+      "color": "#A61E4D"
+    },
+    {
+      "name": "Granite GP",
+      "pts": 90,
+      "wins": 0,
+      "color": "#5F3DC4"
+    },
+    {
+      "name": "Fjord Racing",
+      "pts": 44,
+      "wins": 0,
+      "color": "#0C8599"
+    },
+    {
+      "name": "Delta Works",
+      "pts": 22,
+      "wins": 0,
+      "color": "#F08C00"
+    },
+    {
+      "name": "Ember Team",
+      "pts": 6,
+      "wins": 0,
+      "color": "#C92A2A"
+    }
+  ],
+  "teamColors": {},
+  "backtestSummary": {
+    "top1_full": 0.2830188679245283,
+    "top1_preq": 0.20754716981132076,
+    "top1_pole": 0.20754716981132076,
+    "logloss_full": 2.092899037075859,
+    "logloss_uniform": 2.9957322735539904
+  },
+  "generatedAt": "2026-12-06T23:52:38.673551"
+}

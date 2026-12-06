@@ -1,0 +1,114 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Verify imports
+        run: |
+          python -c "
+          import config
+          import data
+          import features
+          import model
+          import plots
+          import report
+          import synth
+          import build_site
+          print('All imports OK')
+          "
+
+      - name: Run demo mode (fast, no network)
+        run: |
+          python run.py --demo --no-backtest --start 2023
+
+      - name: Check output files exist
+        run: |
+          ls -la output_demo/
+          test -f output_demo/predictions.csv
+          test -f output_demo/report.html
+          echo "Output files verified"
+
+      - name: Run demo backtest
+        run: |
+          python run.py --demo --backtest-from 2024 --start 2023
+
+      - name: Verify backtest outputs
+        run: |
+          ls -la output_demo/backtest*.csv
+          echo "Backtest files verified"
+
+  build-site:
+    runs-on: ubuntu-latest
+    needs: test
+    timeout-minutes: 10
+    if: github.ref == 'refs/heads/main'
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run demo with charts
+        run: |
+          python run.py --demo --no-backtest --start 2023
+
+      - name: Build PITWALL site
+        run: |
+          python build_site.py
+
+      - name: Verify index.html
+        run: |
+          test -f index.html
+          head -5 index.html
+          echo "PITWALL site built successfully"
+
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install ruff
+        run: pip install ruff
+
+      - name: Lint with ruff
+        run: |
+          ruff check . --select E,F,W,I,N,UP,B,C4,PTH,T20,TID,PL --ignore E501

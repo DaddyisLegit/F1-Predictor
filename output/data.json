@@ -1,0 +1,293 @@
+{
+  "event": {
+    "name": "Abu Dhabi Grand Prix",
+    "year": 2026
+  },
+  "mode": "after_qualifying",
+  "isDemo": false,
+  "predictions": [
+    {
+      "driver_name": "Kimi Antonelli",
+      "team": "Mercedes",
+      "grid": 2,
+      "p_win": 0.42598733084509055,
+      "p_podium": 0.6982169617352406,
+      "team_color": "#00D7B6"
+    },
+    {
+      "driver_name": "Max Verstappen",
+      "team": "Red Bull Racing",
+      "grid": 4,
+      "p_win": 0.3473587385640618,
+      "p_podium": 0.4833488273373571,
+      "team_color": "#4781D7"
+    },
+    {
+      "driver_name": "Isack Hadjar",
+      "team": "Red Bull Racing",
+      "grid": 1,
+      "p_win": 0.14765503459458545,
+      "p_podium": 0.7478607983116082,
+      "team_color": "#4781D7"
+    },
+    {
+      "driver_name": "Lando Norris",
+      "team": "McLaren",
+      "grid": 7,
+      "p_win": 0.02910040459686616,
+      "p_podium": 0.1572257833388704,
+      "team_color": "#F47600"
+    },
+    {
+      "driver_name": "George Russell",
+      "team": "Mercedes",
+      "grid": 3,
+      "p_win": 0.01680086643489098,
+      "p_podium": 0.45274780081886884,
+      "team_color": "#00D7B6"
+    },
+    {
+      "driver_name": "Oscar Piastri",
+      "team": "McLaren",
+      "grid": 5,
+      "p_win": 0.012120106616151746,
+      "p_podium": 0.18457738844039162,
+      "team_color": "#F47600"
+    },
+    {
+      "driver_name": "Lewis Hamilton",
+      "team": "Ferrari",
+      "grid": 6,
+      "p_win": 0.008196660598040228,
+      "p_podium": 0.16132789984107376,
+      "team_color": "#ED1131"
+    },
+    {
+      "driver_name": "Charles Leclerc",
+      "team": "Ferrari",
+      "grid": 8,
+      "p_win": 0.0036780878043408184,
+      "p_podium": 0.04848687413633319,
+      "team_color": "#ED1131"
+    },
+    {
+      "driver_name": "Arvid Lindblad",
+      "team": "Racing Bulls",
+      "grid": 9,
+      "p_win": 0.001366467379425567,
+      "p_podium": 0.01591845878717841,
+      "team_color": "#6C98FF"
+    },
+    {
+      "driver_name": "Liam Lawson",
+      "team": "Racing Bulls",
+      "grid": 10,
+      "p_win": 0.0011522104439680237,
+      "p_podium": 0.010897187729718465,
+      "team_color": "#6C98FF"
+    },
+    {
+      "driver_name": "Nico Hulkenberg",
+      "team": "Audi",
+      "grid": 12,
+      "p_win": 0.0008576267887720774,
+      "p_podium": 0.007287744515100547,
+      "team_color": "#F50537"
+    },
+    {
+      "driver_name": "Franco Colapinto",
+      "team": "Alpine",
+      "grid": 13,
+      "p_win": 0.0006985067534404199,
+      "p_podium": 0.004835961282276654,
+      "team_color": "#00A1E8"
+    },
+    {
+      "driver_name": "Pierre Gasly",
+      "team": "Alpine",
+      "grid": 11,
+      "p_win": 0.0006880447062101819,
+      "p_podium": 0.011688640154059394,
+      "team_color": "#00A1E8"
+    },
+    {
+      "driver_name": "Gabriel Bortoleto",
+      "team": "Audi",
+      "grid": 16,
+      "p_win": 0.0006523585473837534,
+      "p_podium": 0.0028230673597744566,
+      "team_color": "#F50537"
+    },
+    {
+      "driver_name": "Oliver Bearman",
+      "team": "Haas F1 Team",
+      "grid": 14,
+      "p_win": 0.0006272707156750052,
+      "p_podium": 0.003216933312160941,
+      "team_color": "#9C9FA2"
+    }
+  ],
+  "driverStandings": [
+    {
+      "driver_name": "Kimi Antonelli",
+      "team": "Mercedes",
+      "pts": 427,
+      "wins": 10,
+      "team_color": "#00D7B6"
+    },
+    {
+      "driver_name": "Max Verstappen",
+      "team": "Red Bull Racing",
+      "pts": 316,
+      "wins": 4,
+      "team_color": "#4781D7"
+    },
+    {
+      "driver_name": "George Russell",
+      "team": "Mercedes",
+      "pts": 282,
+      "wins": 3,
+      "team_color": "#00D7B6"
+    },
+    {
+      "driver_name": "Lewis Hamilton",
+      "team": "Ferrari",
+      "pts": 275,
+      "wins": 1,
+      "team_color": "#ED1131"
+    },
+    {
+      "driver_name": "Lando Norris",
+      "team": "McLaren",
+      "pts": 274,
+      "wins": 3,
+      "team_color": "#F47600"
+    },
+    {
+      "driver_name": "Charles Leclerc",
+      "team": "Ferrari",
+      "pts": 256,
+      "wins": 1,
+      "team_color": "#ED1131"
+    },
+    {
+      "driver_name": "Oscar Piastri",
+      "team": "McLaren",
+      "pts": 182,
+      "wins": 0,
+      "team_color": "#F47600"
+    },
+    {
+      "driver_name": "Isack Hadjar",
+      "team": "Red Bull Racing",
+      "pts": 126,
+      "wins": 0,
+      "team_color": "#4781D7"
+    },
+    {
+      "driver_name": "Liam Lawson",
+      "team": "Racing Bulls",
+      "pts": 91,
+      "wins": 0,
+      "team_color": "#6C98FF"
+    },
+    {
+      "driver_name": "Pierre Gasly",
+      "team": "Alpine",
+      "pts": 52,
+      "wins": 0,
+      "team_color": "#00A1E8"
+    },
+    {
+      "driver_name": "Arvid Lindblad",
+      "team": "Racing Bulls",
+      "pts": 38,
+      "wins": 0,
+      "team_color": "#6C98FF"
+    },
+    {
+      "driver_name": "Franco Colapinto",
+      "team": "Alpine",
+      "pts": 35,
+      "wins": 0,
+      "team_color": "#00A1E8"
+    }
+  ],
+  "teamStandings": [
+    {
+      "name": "Mercedes",
+      "pts": 709,
+      "wins": 13,
+      "color": "#00D7B6"
+    },
+    {
+      "name": "Ferrari",
+      "pts": 531,
+      "wins": 2,
+      "color": "#ED1131"
+    },
+    {
+      "name": "McLaren",
+      "pts": 456,
+      "wins": 3,
+      "color": "#F47600"
+    },
+    {
+      "name": "Red Bull Racing",
+      "pts": 442,
+      "wins": 4,
+      "color": "#4781D7"
+    },
+    {
+      "name": "Racing Bulls",
+      "pts": 130,
+      "wins": 0,
+      "color": "#6C98FF"
+    },
+    {
+      "name": "Alpine",
+      "pts": 87,
+      "wins": 0,
+      "color": "#00A1E8"
+    },
+    {
+      "name": "Haas F1 Team",
+      "pts": 31,
+      "wins": 0,
+      "color": "#9C9FA2"
+    },
+    {
+      "name": "Audi",
+      "pts": 29,
+      "wins": 0,
+      "color": "#F50537"
+    },
+    {
+      "name": "Williams",
+      "pts": 16,
+      "wins": 0,
+      "color": "#1868DB"
+    },
+    {
+      "name": "Aston Martin",
+      "pts": 7,
+      "wins": 0,
+      "color": "#229971"
+    },
+    {
+      "name": "Cadillac",
+      "pts": 0,
+      "wins": 0,
+      "color": "#909090"
+    }
+  ],
+  "teamColors": {},
+  "backtestSummary": {
+    "top1_full": 0.6352941176470588,
+    "top1_preq": 0.4470588235294118,
+    "top1_pole": 0.611764705882353,
+    "logloss_full": 1.0451494092708713,
+    "logloss_uniform": 3.019193889635403
+  },
+  "generatedAt": "2026-12-06T02:10:13.569956"
+}

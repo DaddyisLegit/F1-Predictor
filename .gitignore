@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# FastF1 cache (can be regenerated)
+data/fastf1_cache/
+
+# Output files (generated)
+output/*.png
+output/*.csv
+output/*.html
+output/data.json
+output_demo/*.png
+output_demo/*.csv
+output_demo/*.html
+output_demo/data.json
+
+# Dashboard generated images and data
+dashboard/images/*.png
+dashboard/data/data.json
+
+# HTML and CSS files generated from run (at root)
+index.html
+styles.css
+
+# OS files
+.DS_Store
+Thumbs.db

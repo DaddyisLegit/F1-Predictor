@@ -1,0 +1,23 @@
+year,round,event_name,location,event_date,abbr,driver_name,team,team_color,grid,qpos,quali_time,finish,points,sprint_points,dnf,status
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,HAD,Isack Hadjar,Red Bull Racing,4781D7,1.0,1.0,83.956,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,ANT,Kimi Antonelli,Mercedes,00D7B6,2.0,2.0,84.073,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,RUS,George Russell,Mercedes,00D7B6,3.0,3.0,84.16,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,VER,Max Verstappen,Red Bull Racing,4781D7,4.0,4.0,84.164,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,PIA,Oscar Piastri,McLaren,F47600,5.0,5.0,84.222,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,HAM,Lewis Hamilton,Ferrari,ED1131,6.0,6.0,84.225,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,NOR,Lando Norris,McLaren,F47600,7.0,7.0,84.309,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,LEC,Charles Leclerc,Ferrari,ED1131,8.0,8.0,84.39,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,LIN,Arvid Lindblad,Racing Bulls,6C98FF,9.0,9.0,84.713,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,LAW,Liam Lawson,Racing Bulls,6C98FF,10.0,10.0,85.053,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,GAS,Pierre Gasly,Alpine,00A1E8,11.0,11.0,85.169,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,HUL,Nico Hulkenberg,Audi,F50537,12.0,12.0,85.21,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,COL,Franco Colapinto,Alpine,00A1E8,13.0,13.0,85.32,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,BEA,Oliver Bearman,Haas F1 Team,9C9FA2,14.0,14.0,85.548,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,SAI,Carlos Sainz,Williams,1868DB,15.0,15.0,85.801,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,BOR,Gabriel Bortoleto,Audi,F50537,16.0,16.0,85.476,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,ALB,Alexander Albon,Williams,1868DB,17.0,17.0,86.102,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,CAM,Rafael Camara,Haas F1 Team,9C9FA2,18.0,18.0,86.458,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,ALO,Fernando Alonso,Aston Martin,229971,19.0,19.0,86.513,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,STR,Lance Stroll,Aston Martin,229971,20.0,20.0,86.81,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,BOT,Valtteri Bottas,Cadillac,909090,21.0,21.0,86.851,,0,0.0,,Finished
+2026,23,Abu Dhabi Grand Prix,Yas Marina,2026-12-06,PER,Sergio Perez,Cadillac,909090,22.0,22.0,86.994,,0,0.0,,Finished
